@@ -1,9 +1,12 @@
-<nav id="dropdown-menu" class="menu-hidden">
-        <ul class="hamburgermenu">
-            <li><a href="Homepage.php">Home</a></li>
-            <li><a href="Films.php">Films</a></li>
-            <li><a href="Tickets.php">Tickets</a></li>
-            <li><a href="Profiel.php">Profiel</a></li>
-        </ul>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Cinema.css">
+</head>
+<body>
     
-</nav>
+</body>
+</html>
