@@ -2,7 +2,7 @@
 
 <main>
 
-<h1>Films!</h1>
+<h1>Films</h1>
 
 </main>
 

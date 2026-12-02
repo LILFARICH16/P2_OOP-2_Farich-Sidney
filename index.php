@@ -2,7 +2,7 @@
 
 <main>
 
-<h1>Welkom bij de Cinema!</h1>
+<h1>Welkom bij de Cinema!!!</h1>
 
 </main>
 

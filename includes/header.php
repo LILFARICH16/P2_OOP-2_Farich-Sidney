@@ -16,6 +16,6 @@
         <a href="films.php">Games</a>
         <a href="tickets.php">Log In</a>
         <a href="login.php">Sign In</a>
-        <a href="profiel.php">Sign In</a>
+        <a href="profiel.php">Profiel</a>
     </nav> 
 </header>

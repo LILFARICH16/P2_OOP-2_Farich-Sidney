@@ -1,7 +1,7 @@
 <footer>
 
     <a>Dit is de onze Footer!</a>
-    <a>Minecraft Steve-</a>
+    <a>Minecraft Steve</a>
 
     <button id="darkmode_button">Night</button>
 

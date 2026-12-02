@@ -2,7 +2,7 @@
 
 <main>
 
-<h1>Tickets</h1>
+<h1>Tickets!</h1>
 
 </main>
 
