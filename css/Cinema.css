@@ -5,6 +5,10 @@
   --header_navbar: rgb(197, 194, 13);
 }
 
+* {
+    margin: 0;
+    padding: 0;
+}
 
 /* Header */
 
@@ -36,11 +40,4 @@ header > nav > a {
 header > nav > a:hover {
     color: var(--black);
     background-color: var(--white);
-}
-
-
-
-* {
-    margin: 0;
-    padding: 0;
 }
