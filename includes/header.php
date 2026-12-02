@@ -13,8 +13,9 @@
 
     <nav>
         <a href="index.php">Home</a>
-        <a href="gamepage.php">Games</a>
-        <a href="login.php">Log In</a>
-        <a href="signin.php">Sign In</a>
+        <a href="films.php">Games</a>
+        <a href="tickets.php">Log In</a>
+        <a href="login.php">Sign In</a>
+        <a href="profiel.php">Sign In</a>
     </nav> 
 </header>
