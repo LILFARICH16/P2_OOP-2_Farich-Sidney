@@ -2,7 +2,7 @@
 
 <main>
 
-<h1>Profiel</h1>
+<h1>Profiel!</h1>
 
 </main>
 
