@@ -1,3 +1,45 @@
+:root {
+  --white: white;
+  --black: black;
+  --background: rgb(25, 27, 45);
+  --header_navbar: rgb(197, 194, 13);
+}
+
+
+/* Header */
+
+header {
+    background-color: var(--header_navbar);
+    padding: 0.8vw;
+
+    display: flex;               
+    align-items: center;         
+    justify-content: space-between;
+}
+
+header > nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px;
+}
+
+header > nav > a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 1.6rem;
+    padding: 0.2vw 0.6vw;
+    border-radius: 6px;
+    transition: 0.2s ease;
+}
+
+header > nav > a:hover {
+    color: var(--black);
+    background-color: var(--white);
+}
+
+
+
 * {
     margin: 0;
     padding: 0;
