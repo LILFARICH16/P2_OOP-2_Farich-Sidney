@@ -2,7 +2,7 @@
   --white: white;
   --black: black;
   --background: rgb(25, 27, 45);
-  --header_navbar: rgb(197, 194, 13);
+  --header_navbar: rgb(199, 179, 27);
 }
 
 
@@ -10,8 +10,7 @@
 
 header {
     background-color: var(--header_navbar);
-    padding: 0.8vw;
-
+    padding: 2vw;
     display: flex;               
     align-items: center;         
     justify-content: space-between;
