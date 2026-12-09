@@ -5,11 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Absolute Cinema</title>
     <link rel="stylesheet" href="css/Cinema.css?v=<?php echo time(); ?>">
+    <link rel="icon" href="img/AcinLogo.png" type="image/default.png">
 </head>
 <body>
 <header>
 
-    <img src="img/logo_gameverse.png" alt="AbsoluteCinema Logo" class="logo">
+    <img src="img/AcinLogo" alt="AbsoluteCinema Logo" class="logo">
 
     <nav>
         <a href="index.php">Home</a>

@@ -14,7 +14,7 @@
 
 header {
     background-color: var(--header_navbar);
-    padding: 2vw;
+    padding: 1.5vw;
     display: flex;               
     align-items: center;         
     justify-content: space-between;
