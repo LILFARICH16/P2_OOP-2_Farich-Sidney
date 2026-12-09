@@ -10,7 +10,7 @@
 <body>
 <header>
 
-    <img src="img/AcinLogo" alt="AbsoluteCinema Logo" class="logo">
+    <img src="img/Acinlogo.png" alt="AbsoluteCinema Logo" class="logo">
 
     <nav>
         <a href="index.php">Home</a>

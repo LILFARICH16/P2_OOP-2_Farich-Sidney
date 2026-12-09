@@ -41,6 +41,11 @@ header > nav > a:hover {
     background-color: var(--white);
 }
 
+header > .logo {
+    width: 120px;
+    height: auto;
+}
+
 /* body */
 body {
     background-color: rgb(228, 226, 226);
