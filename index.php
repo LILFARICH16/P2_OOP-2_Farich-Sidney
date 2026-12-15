@@ -1,45 +1,58 @@
 <?php include 'includes/header.php';?>
 
 <main>
-    <!-- Slideshow container -->
-<div class="slideshow-container">
+  <h1 class="Welkom">Welkom bij Absolute Cinema!!!</h1>
 
-  <!-- Full-width images with number and caption text -->
-  <div class="mySlides fade">
-    <div class="numbertext">1 / 3</div>
-    <img src="img/AcinLogo.png" style="width:100%">
-    <div class="text">Caption Text</div>
-  </div>
+<section class="slideshow-container">
 
-  <div class="mySlides fade">
-    <div class="numbertext">2 / 3</div>
-    <img src="img2.jpg" style="width:100%">
-    <div class="text">Caption Two</div>
-  </div>
+<section class="mySlides fade">
+  <p class="numbertext">1 / 3</p>
+  <img src="img/BackroomsFilm.png" style="width:100%">
+  <p class="text">The Backrooms Movie</p>
+</section>
 
-  <div class="mySlides fade">
-    <div class="numbertext">3 / 3</div>
-    <img src="img3.jpg" style="width:100%">
-    <div class="text">Caption Three</div>
-  </div>
+<section class="mySlides fade">
+  <p class="numbertext">2 / 3</p>
+  <img src="img/BackroomsFilm.png" style="width:100%">
+  <p class="text">Caption Two</p>
+</section>
 
-  <!-- Next and previous buttons -->
-  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-  <a class="next" onclick="plusSlides(1)">&#10095;</a>
-</div>
+<section class="mySlides fade">
+  <p class="numbertext">3 / 3</p>
+  <img src="img_mountains_wide.jpg" style="width:100%">
+  <p class="text">Caption Three</p>
+</section>
+
+</section>
 <br>
 
-<!-- The dots/circles -->
 <div style="text-align:center">
-  <span class="dot" onclick="currentSlide(1)"></span>
-  <span class="dot" onclick="currentSlide(2)"></span>
-  <span class="dot" onclick="currentSlide(3)"></span>
+  <span class="dot"></span> 
+  <span class="dot"></span> 
+  <span class="dot"></span> 
 </div>
-    
 
-<h1>Welkom bij de Cinema!!!</h1>
 
-<script src="Acin.js"></script>
+
+
+<!-- In je navigatiebalk rechtsboven -->
+<a href="Profiel.php" onclick="openNav(); return false;">Profiel</a>
+
+<!-- De sidebar zelf -->
+<div id="mySidebar" class="sidebar">
+    <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+    <a href="Profiel.php">Mijn profiel</a>
+    <a href="Tickets.php">Mijn tickets</a>
+    <a href="Login.php">Uitloggen</a>
+</div>
+
+<div id="main">
+  <button class="openbtn" onclick="openNav()">☰ Open Sidebar</button>  
+  <h2>Collapsed Sidebar</h2>
+  <p>Click on the hamburger menu/bar icon to open the sidebar, and push this content to the right.</p>
+</div>
+
+<script src="Javascript/Acin.js"></script>
 
 </main>
 
