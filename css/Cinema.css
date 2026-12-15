@@ -162,13 +162,13 @@ main {
 }
 
 /* films */
-.GamesIntro {
+/* .alleFilms {
     border: 5px solid white;
     border-radius: 10px;
     margin-top: 50px;
-}
+} */
 
-.GamesIntro > a > img {
+.alleFilms > a > img {
     border: 5px solid white;
     border-radius: 10px;
     margin-left: 100px;
