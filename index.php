@@ -13,7 +13,7 @@
 
 <section class="mySlides fade">
   <p class="numbertext">2 / 3</p>
-  <img src="img/BackroomsFilm.png" style="width:100%">
+  <img src="img/GMZFilm.png" style="width:100%">
   <p class="text">Caption Two</p>
 </section>
 

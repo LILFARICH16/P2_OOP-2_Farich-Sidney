@@ -139,7 +139,7 @@ img {vertical-align: middle;}
 }
 
 .alleFilms > a > img {
-    border: 5px solid white;
+    border: 5px solid rgb(27, 27, 27);
     border-radius: 10px;
     margin-left: 100px;
     height: 400px;

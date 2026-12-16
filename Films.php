@@ -10,11 +10,11 @@
         </a>
 
         <a href="AceCombat7.html">
-        <img src="img/AceCombat7.png" alt="AceCombat7" class="AceCombat7">
+        <img src="img/GMZFilm2.png" alt="Godzilla Minus Zero" class="GMZ">
         </a>  
 
         <a href="Battlefield6.html">
-        <img src="img/Battlefield6.jpg" alt="Battlefield6" class="Battlefield6">
+        <img src="img/AvengersDoomsday.png" alt="Avengers Doomsday" class="AG">
         </a>
 
 
